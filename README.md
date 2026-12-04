@@ -15,7 +15,7 @@ Personal [Scoop](https://scoop.sh) bucket. The Windows command-line installer.
 | LM-Studio [🌐](https://lmstudio.ai/) [📄](bucket/LM-Studio.json) | 0.4.29-2 | 2026-11-26 |
 | openchamber [🌐](https://openchamber.dev/) [📄](bucket/openchamber.json) | 2.8.2 | 2026-12-01 |
 | PVZGE [🌐](https://github.com/Gzh0821/pvzg_site) [📄](bucket/PVZGE.json) | 0.16.31 | 2026-11-25 |
-| RHI [🌐](https://github.com/RankFTW/RHI) [📄](bucket/RHI.json) | 2.9.6.3 | 2026-11-30 |
+| RHI [🌐](https://github.com/RankFTW/RHI) [📄](bucket/RHI.json) | 2.9.6.4 | 2026-12-04 |
 | voicebox [🌐](https://voicebox.sh/) [📄](bucket/voicebox.json) | 0.5.0 | 2026-04-26 |
 | zapfast [🌐](https://zapfast.rocks/) [📄](bucket/zapfast.json) | 0.21.3 | 2026-11-17 |
 <!-- manifests:end -->
