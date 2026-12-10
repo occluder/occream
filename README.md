@@ -10,12 +10,12 @@ Personal [Scoop](https://scoop.sh) bucket. The Windows command-line installer.
 | Manifest | Version | Last updated |
 | --- | --- | --- |
 | Argus [🌐](https://argustask.com/) [📄](bucket/Argus.json) | 0.8.0 | 2026-12-07 |
-| dbx [🌐](https://github.com/t8y2/dbx) [📄](bucket/dbx.json) | 0.6.78 | 2026-12-07 |
+| dbx [🌐](https://github.com/t8y2/dbx) [📄](bucket/dbx.json) | 0.6.79 | 2026-12-10 |
 | frame [🌐](https://www.framegui.app/) [📄](bucket/frame.json) | 0.35.0 | 2026-11-24 |
-| LM-Studio [🌐](https://lmstudio.ai/) [📄](bucket/LM-Studio.json) | 0.4.30-2 | 2026-12-05 |
+| LM-Studio [🌐](https://lmstudio.ai/) [📄](bucket/LM-Studio.json) | 0.4.31-1 | 2026-12-10 |
 | openchamber [🌐](https://openchamber.dev/) [📄](bucket/openchamber.json) | 2.9.1 | 2026-12-09 |
 | PVZGE [🌐](https://github.com/Gzh0821/pvzg_site) [📄](bucket/PVZGE.json) | 0.16.31 | 2026-11-25 |
-| RHI [🌐](https://github.com/RankFTW/RHI) [📄](bucket/RHI.json) | 2.9.6.7 | 2026-12-10 |
+| RHI [🌐](https://github.com/RankFTW/RHI) [📄](bucket/RHI.json) | 2.9.6.8 | 2026-12-10 |
 | voicebox [🌐](https://voicebox.sh/) [📄](bucket/voicebox.json) | 0.5.0 | 2026-04-26 |
 | zapfast [🌐](https://zapfast.rocks/) [📄](bucket/zapfast.json) | 0.22.0 | 2026-12-10 |
 <!-- manifests:end -->
