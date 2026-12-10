@@ -1,5 +1,5 @@
 {
-    "version": "0.21.3",
+    "version": "0.22.0",
     "description": "Fast, native WhatsApp client built in Rust with egui",
     "homepage": "https://zapfast.rocks/",
     "license": {
@@ -9,12 +9,12 @@
     "notes": "Update through Scoop ('scoop update zapfast'); ZapFast's built-in updater replaces the exe next to the portable marker, which is the copy Scoop manages.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/crmne/zapfast/releases/download/v0.21.3/zapfast-v0.21.3-x86_64-pc-windows-msvc.zip",
-            "hash": "00c4b9665e45312829572993ea2dd01cfa698ae0489326a777975ece51c0c147"
+            "url": "https://github.com/crmne/zapfast/releases/download/v0.22.0/zapfast-v0.22.0-x86_64-pc-windows-msvc.zip",
+            "hash": "be9879f0863819fff6b310ebc5ee48439cabca5644d35fd195b3fd5334982c85"
         },
         "arm64": {
-            "url": "https://github.com/crmne/zapfast/releases/download/v0.21.3/zapfast-v0.21.3-aarch64-pc-windows-msvc.zip",
-            "hash": "707acf06d742734a47af55a000b735896fda0df15bc8a149aa0fb97ddeaf98b7"
+            "url": "https://github.com/crmne/zapfast/releases/download/v0.22.0/zapfast-v0.22.0-aarch64-pc-windows-msvc.zip",
+            "hash": "7498e9f74e9aa245b9352fc9e43689db420aa10dab4011a3ea7fff0f9659b0e4"
         }
     },
     "pre_install": [
