@@ -10,7 +10,7 @@ Personal [Scoop](https://scoop.sh) bucket. The Windows command-line installer.
 | Manifest | Version | Last updated |
 | --- | --- | --- |
 | Argus [🌐](https://argustask.com/) [📄](bucket/Argus.json) | 0.8.0 | 2026-12-07 |
-| dbx [🌐](https://github.com/t8y2/dbx) [📄](bucket/dbx.json) | 0.6.79 | 2026-12-10 |
+| dbx [🌐](https://github.com/t8y2/dbx) [📄](bucket/dbx.json) | 0.6.80 | 2026-12-13 |
 | frame [🌐](https://www.framegui.app/) [📄](bucket/frame.json) | 0.35.0 | 2026-11-24 |
 | LM-Studio [🌐](https://lmstudio.ai/) [📄](bucket/LM-Studio.json) | 0.4.31-1 | 2026-12-10 |
 | openchamber [🌐](https://openchamber.dev/) [📄](bucket/openchamber.json) | 2.10.0 | 2026-12-12 |
