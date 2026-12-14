@@ -19,7 +19,7 @@ Personal [Scoop](https://scoop.sh) bucket. The Windows command-line installer.
 | rox [🌐](https://rox.music) [📄](bucket/rox.json) | 1.36.5 | 2026-12-12 |
 | soia [🌐](https://github.com/FengZeng/soia) [📄](bucket/soia.json) | 0.2.15 | 2026-12-12 |
 | voicebox [🌐](https://voicebox.sh/) [📄](bucket/voicebox.json) | 0.5.0 | 2026-04-26 |
-| zapfast [🌐](https://zapfast.rocks/) [📄](bucket/zapfast.json) | 0.22.0 | 2026-12-10 |
+| zapfast [🌐](https://zapfast.rocks/) [📄](bucket/zapfast.json) | 0.22.1 | 2026-12-14 |
 <!-- manifests:end -->
 
 ## Install
