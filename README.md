@@ -14,7 +14,7 @@ Personal [Scoop](https://scoop.sh) bucket. The Windows command-line installer.
 | frame [🌐](https://www.framegui.app/) [📄](bucket/frame.json) | 0.35.0 | 2026-11-24 |
 | LM-Studio [🌐](https://lmstudio.ai/) [📄](bucket/LM-Studio.json) | 0.4.32-3 | 2026-12-20 |
 | nectarlink [🌐](https://nectarlink.org/) [📄](bucket/nectarlink.json) | 0.1.7 | 2026-12-21 |
-| openchamber [🌐](https://openchamber.dev/) [📄](bucket/openchamber.json) | 2.11.1 | 2026-12-20 |
+| openchamber [🌐](https://openchamber.dev/) [📄](bucket/openchamber.json) | 2.11.2 | 2026-12-22 |
 | PVZGE [🌐](https://github.com/Gzh0821/pvzg_site) [📄](bucket/PVZGE.json) | 0.16.31 | 2026-11-25 |
 | RHI [🌐](https://github.com/RankFTW/RHI) [📄](bucket/RHI.json) | 2.9.7.1 | 2026-12-21 |
 | rox [🌐](https://rox.music) [📄](bucket/rox.json) | 1.36.5 | 2026-12-12 |
