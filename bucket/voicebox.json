@@ -12,6 +12,7 @@
     },
     "bin": [
         "voicebox.exe",
+        "voicebox-mcp.exe",
         "voicebox-server.exe"
     ],
     "shortcuts": [
