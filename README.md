@@ -18,7 +18,7 @@ Personal [Scoop](https://scoop.sh) bucket. The Windows command-line installer.
 | PVZGE [🌐](https://github.com/Gzh0821/pvzg_site) [📄](bucket/PVZGE.json) | 0.16.31 | 2026-11-25 |
 | RHI [🌐](https://github.com/RankFTW/RHI) [📄](bucket/RHI.json) | 2.9.7.3 | 2026-12-24 |
 | rox [🌐](https://rox.music) [📄](bucket/rox.json) | 1.36.5 | 2026-12-12 |
-| soia [🌐](https://github.com/FengZeng/soia) [📄](bucket/soia.json) | 0.2.15 | 2026-12-12 |
+| soia [🌐](https://github.com/FengZeng/soia) [📄](bucket/soia.json) | 0.2.16 | 2026-12-27 |
 | voicebox [🌐](https://voicebox.sh/) [📄](bucket/voicebox.json) | 0.5.0 | 2026-04-26 |
 | zapfast [🌐](https://zapfast.rocks/) [📄](bucket/zapfast.json) | 0.22.2 | 2026-12-23 |
 <!-- manifests:end -->
