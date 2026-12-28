@@ -9,7 +9,7 @@ Personal [Scoop](https://scoop.sh) bucket. The Windows command-line installer.
 <!-- manifests:start -->
 | Manifest | Version | Last updated |
 | --- | --- | --- |
-| Argus [🌐](https://argustask.com/) [📄](bucket/Argus.json) | 0.9.2 | 2026-12-21 |
+| Argus [🌐](https://argustask.com/) [📄](bucket/Argus.json) | 0.10.0 | 2026-12-28 |
 | dbx [🌐](https://github.com/t8y2/dbx) [📄](bucket/dbx.json) | 0.6.85 | 2026-12-25 |
 | frame [🌐](https://www.framegui.app/) [📄](bucket/frame.json) | 0.35.0 | 2026-11-24 |
 | LM-Studio [🌐](https://lmstudio.ai/) [📄](bucket/LM-Studio.json) | 0.4.32-3 | 2026-12-20 |
@@ -20,7 +20,7 @@ Personal [Scoop](https://scoop.sh) bucket. The Windows command-line installer.
 | rox [🌐](https://rox.music) [📄](bucket/rox.json) | 1.36.5 | 2026-12-12 |
 | soia [🌐](https://github.com/FengZeng/soia) [📄](bucket/soia.json) | 0.2.16 | 2026-12-27 |
 | voicebox [🌐](https://voicebox.sh/) [📄](bucket/voicebox.json) | 0.7.3 | 2026-12-27 |
-| zapfast [🌐](https://zapfast.rocks/) [📄](bucket/zapfast.json) | 0.22.2 | 2026-12-23 |
+| zapfast [🌐](https://zapfast.rocks/) [📄](bucket/zapfast.json) | 0.23.0 | 2026-12-28 |
 <!-- manifests:end -->
 
 ## Install
