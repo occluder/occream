@@ -20,7 +20,15 @@
             "hash": "85d90e49605bc61e2c4d98da8dd1a02fa20c3f75375cd62a76719e3c8e0b7a69"
         }
     },
-    "extract_dir": "$_2_",
+    "pre_install": [
+        "# NSIS payloads land the app under a literal folder named $_<n>_; the index shifts between builds, so lift whatever folder holds the exe",
+        "Get-ChildItem -Path \"$dir\" -Directory -Filter '$_*_' | ForEach-Object {",
+        "    Get-ChildItem -Path $_.FullName -Force | Move-Item -Destination $dir -Force",
+        "    Remove-Item -Path $_.FullName -Recurse -Force",
+        "}",
+        "# Installer-only files: the plugin dir, the NSIS uninstaller and the updater helper",
+        "Remove-Item -Path (Join-Path $dir '$PLUGINSDIR'), (Join-Path $dir 'uninstall.exe'), (Join-Path $dir 'finish-update.cmd') -Recurse -Force -ErrorAction Ignore"
+    ],
     "bin": [
         "nectarlink-desktop.exe",
         "nectarlink-agent.exe"
